@@ -6,7 +6,7 @@ class Solution(object):
         """
         low = 0
         high = 0
-        for i in range(len(nums)):
+        while high<len(nums):
             if nums[high]==0:
                 high+=1
 
