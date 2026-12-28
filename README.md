@@ -73,4 +73,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0713-subarray-product-less-than-k](https://github.com/Jashwanthyadav7/LeetcodeProblems/tree/master/0713-subarray-product-less-than-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/Jashwanthyadav7/LeetcodeProblems/tree/master/1004-max-consecutive-ones-iii) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/Jashwanthyadav7/LeetcodeProblems/tree/master/0191-number-of-1-bits) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0191-number-of-1-bits](https://github.com/Jashwanthyadav7/LeetcodeProblems/tree/master/0191-number-of-1-bits) |
 <!---LeetCode Topics End-->
